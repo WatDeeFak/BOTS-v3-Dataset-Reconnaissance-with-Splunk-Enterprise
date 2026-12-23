@@ -24,7 +24,6 @@ The investigation is organized into six activities. It starts with a high-level 
 
 - Splunk Search Processing Language (SPL)
 - Dataset reconnaissance and telemetry inventory
-- `stats`, `eventstats`, `timechart`, `fieldsummary`, `eval`, `case`, `rex`, and `strftime`
 - Host, source, and sourcetype analysis
 - Raw-event and extracted-field validation
 - Windows Security Event ID familiarization

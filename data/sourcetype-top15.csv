@@ -1,0 +1,16 @@
+sourcetype,"event_count"
+syslog,283976
+"stream:ip",227872
+"osquery:results",219997
+"stream:dns",218456
+"stream:udp",157960
+winhostmon,129679
+"aws:cloudwatchlogs",115145
+"aws:cloudwatchlogs:vpcflow",97448
+"stream:tcp",84031
+"osquery:info",83961
+"cisco:asa",80192
+"wineventlog:security",46469
+"stream:mysql",42541
+"aws:rds:audit",35192
+"stream:http",24191

@@ -1,0 +1,7 @@
+sourcetype,"missing_core","event_count"
+"WinEventLog:Security","Core fields present",46469
+"aws:cloudtrail","Core fields present",6515
+"aws:cloudtrail","Missing AWS core fields",56
+"linux_secure","Core fields present",350
+"stream:dns","Core fields present",175094
+"stream:dns","Missing DNS core fields",43362

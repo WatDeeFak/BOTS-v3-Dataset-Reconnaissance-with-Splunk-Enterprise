@@ -1,0 +1,5 @@
+sourcetype,"total_events","aws_eventName","aws_eventSource","aws_sourceIPAddress","aws_awsRegion","win_EventCode","win_ComputerName","win_TaskCategory","dns_src_ip","dns_dest_ip","dns_query","dns_query_type","dns_reply_code","dns_transport","linux_process","linux_pid"
+"WinEventLog:Security",46469,0,0,0,0,46469,46469,46469,0,0,0,0,0,0,0,0
+"aws:cloudtrail",6571,6558,6546,6564,6539,0,0,0,0,0,0,0,0,0,0,0
+"linux_secure",350,0,0,0,0,0,0,0,0,0,0,0,0,0,350,337
+"stream:dns",218456,0,0,0,0,0,0,0,179844,187167,26539,3086,171917,175094,0,0

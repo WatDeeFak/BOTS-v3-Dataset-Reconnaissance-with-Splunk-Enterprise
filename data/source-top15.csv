@@ -1,0 +1,16 @@
+source,"event_count","event_share_pct","total_events"
+"/var/log/osquery/osqueryd.results.log",219356,"10.53",2083056
+"/var/log/syslog",203740,"9.78",2083056
+"stream:ip",185548,"8.91",2083056
+"stream:dns",175094,"8.41",2083056
+"stream:udp",151498,"7.27",2083056
+"PerfmonMk:Process",139828,"6.71",2083056
+"lambda:DNS",115145,"5.53",2083056
+"lambda:vpcflowlogs:us-west-1",97448,"4.68",2083056
+"udp:514",80192,"3.85",2083056
+cisconvmflowdata,78459,"3.77",2083056
+service,52774,"2.53",2083056
+"WinEventLog:Security",46469,"2.23",2083056
+"/var/log/osquery/osqueryd.INFO",44564,"2.14",2083056
+"stream:Splunk_IP",42324,"2.03",2083056
+driver,40972,"1.97",2083056
